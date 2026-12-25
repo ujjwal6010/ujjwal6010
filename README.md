@@ -1,69 +1,98 @@
-<!-- Animated Typing Header -->
 <div align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&pause=1000&color=00E5FF&center=true&vCenter=true&width=600&lines=Hi,+I'm+Ujjwal+Garg;CSE+Undergrad+@+IIIT+Kota;Building+AI-Powered+Web+Apps;Edge+AI+%26+LLM+Systems" alt="Typing SVG" />
-  </a>
+
+# Ujjwal Garg
+
+**Computer Science undergraduate at IIIT Kota**  
+Backend engineering · Edge AI · Applied AI
+
+[**Enter Mission Control ↗**](https://ujjwalgarg.in/) · [Projects](#mission-log) · [Skills](#technical-skills) · [Contact](#connect-with-me)
+
 </div>
 
 ---
 
-###  About Me
+## About me
 
-<table align="center" style="border-collapse: collapse; border: none;">
-  <tr style="border: none;">
-    <td width="65%" style="border: none;">
-      <ul>
-        <li> <b>Computer Science & Engineering</b> student at IIIT Kota with a focus on applied AI.</li>
-        <li> Building AI-powered web applications, Edge AI solutions, and LLM-enabled systems.</li>
-        <li> <b>1st Place Winner</b> at the Enigma x OpenAI hackathon and finalist in Hacksagon '26 and GFG Hackathon.</li>
-        <li> Let's connect on <a href="https://www.linkedin.com/in/ujjwal-garg-a56245333/">LinkedIn</a>.</li>
-      </ul>
-    </td>
-    <td width="35%" align="center" style="border: none;">
-      <!-- Reliable GitHub-hosted GIF that bypasses Camo blocking -->
-      <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" alt="Coding GIF" width="220" style="border-radius: 10px;" />
-    </td>
-  </tr>
-</table>
+I build AI-powered web applications, with a focus on systems that work under real constraints. That includes crop-disease detection on phones with no internet connection and healthcare assistants people can reach through an ordinary phone call.
 
----
+- **Winner** · EnigmaxOpenAI, RIET Jaipur — Janani AI
+- **Finalist** · GFG Hackathon, IIIT Kota — AgriScan
+- **Finalist** · Hacksagon ’26, IIIT Gwalior — Janani 2.0
 
-### 💻 Tech Stack & Tools
+## Mission Log
+
+Expand a mission to see how it works.
+
+<details>
+<summary><strong>SAT-01 · Janani AI</strong> — Voice-first healthcare in 22+ Indian languages</summary>
+
+<br>
+
+A multilingual healthcare assistant with hands-free interaction. The speech pipeline converts voice to text and speaks the reply. ChromaDB retrieves relevant context for the Groq-hosted language model.
+
+**Stack** · ChromaDB, Groq, speech-to-text, text-to-speech
+
+[Live demo](https://ujjuking.xyz/) · [Repository](https://github.com/apoorvslst/riet_maai) · [Portfolio chapter](https://ujjwalgarg.in/#janani)
+
+</details>
+
+<details>
+<summary><strong>SAT-02 · AgriScan</strong> — Offline crop-disease detection on a phone</summary>
+
+<br>
+
+The PWA runs crop-disease classification in the browser using TensorFlow.js and YOLOv8. Farmers can scan a leaf without internet access, and the SMS workflow helps connect them with experts when connectivity is limited.
+
+**Stack** · TensorFlow.js, YOLOv8, PWA, Node.js, SMS
+
+[Live site](https://agriscan.live/) · [Repository](https://github.com/ujjwal6010/crop) · [Portfolio chapter](https://ujjwalgarg.in/#agriscan)
+
+</details>
+
+<details>
+<summary><strong>SAT-03 · Mantri Drishti</strong> — Explainable risk screening for public works</summary>
+
+<br>
+
+Screens MPLADS projects by combining rules, anomaly detection, project similarity, and peer benchmarks. Reviewers can trace risk flags to supporting records through an entity graph.
+
+**Stack** · FastAPI, scikit-learn, React, TypeScript
+
+[Live demo](https://mantri-inky.vercel.app/) · [Repository](https://github.com/ujjwal6010/mantri_sih) · [Portfolio chapter](https://ujjwalgarg.in/#mantri)
+
+</details>
+
+<details>
+<summary><strong>SAT-04 · IndraDev</strong> — Extreme precipitation across ensemble forecasts</summary>
+
+<br>
+
+Tracks storm objects across GEFS forecast members using NOAA NOMADS data to show where storm paths and persistence agree.
+
+**Stack** · FastAPI, xarray, NetworkX, MapLibre
+
+[Live dashboard](https://deploy-indradev.vercel.app/) · [Repository](https://github.com/ujjwal6010/indra_dev) · [Portfolio chapter](https://ujjwalgarg.in/#indradev)
+
+</details>
+
+## Technical Skills
+
+| Area | Skills |
+| --- | --- |
+| **Languages** | JavaScript, Python, C/C++, SQL |
+| **Frontend** | React, Next.js, HTML, CSS, Tailwind CSS |
+| **Backend** | Node.js, Express, FastAPI, REST APIs |
+| **Databases** | MongoDB, PostgreSQL, ChromaDB |
+| **AI / LLM** | RAG pipelines, Groq / Llama 3 APIs, TensorFlow.js |
+| **Tools** | Git, GitHub, Postman, Twilio |
+| **Core CS** | Data Structures & Algorithms, OOP, DBMS, Operating Systems, Computer Networks |
+
+## Connect With Me
 
 <div align="center">
-  <!-- Languages -->
-  <img src="https://img.shields.io/badge/C%2F%2FC%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C/C++" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JS" />
-  <br>
-  <!-- Frontend & Backend -->
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white" alt="Node" />
-  <img src="https://img.shields.io/badge/Express.js-404D59?style=for-the-badge" alt="Express" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=FastAPI&logoColor=white" alt="FastAPI" />
-  <br>
-  <!-- Databases & AI/ML -->
-  <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
-  <img src="https://img.shields.io/badge/ChromaDB-FF4F00?style=for-the-badge" alt="ChromaDB" />
-  <img src="https://img.shields.io/badge/TensorFlow.js-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow" />
-  <img src="https://img.shields.io/badge/YOLOv8-00FFFF?style=for-the-badge" alt="YOLOv8" />
-  <br>
-  <!-- Tools -->
-  <img src="https://img.shields.io/badge/Twilio-F22F46?style=for-the-badge&logo=twilio&logoColor=white" alt="Twilio" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/PWA-5A0FC8?style=for-the-badge&logo=pwa&logoColor=white" alt="PWA" />
-  <img src="https://img.shields.io/badge/FFmpeg-007808?style=for-the-badge&logo=ffmpeg&logoColor=white" alt="FFmpeg" />
-</div>
 
----
+<a href="https://ujjwalgarg.in/"><img src="https://img.shields.io/badge/Portfolio-ujjwalgarg.in-18181B?style=for-the-badge" alt="Portfolio at ujjwalgarg.in" /></a>
+<a href="mailto:ujjwalgarghsr28@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email Ujjwal" /></a>
+<a href="https://www.linkedin.com/in/ujjwal-garg-a56245333/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="Ujjwal on LinkedIn" /></a>
 
-### 📫 Connect With Me
-
-<div align="center">
-  <a href="mailto:ujjwalgarghsr28@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://www.linkedin.com/in/ujjwal-garg-a56245333/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
 </div>
