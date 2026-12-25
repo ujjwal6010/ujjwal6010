@@ -1,98 +1,93 @@
 <div align="center">
-
-# Ujjwal Garg
-
-**Computer Science undergraduate at IIIT Kota**  
-Backend engineering · Edge AI · Applied AI
-
-[**Enter Mission Control ↗**](https://ujjwalgarg.in/) · [Projects](#mission-log) · [Skills](#technical-skills) · [Contact](#connect-with-me)
-
+  <a href="https://ujjwalgarg.in/"><img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:090D17,55:132638,100:106879&amp;height=175&amp;section=header&amp;text=Ujjwal%20Garg&amp;fontColor=F0F6FC&amp;fontSize=56&amp;fontAlignY=43&amp;desc=MISSION%20CONTROL&amp;descAlignY=67&amp;descSize=16&amp;animation=fadeIn" width="100%" alt="Ujjwal Garg — Mission Control"></a>
+  <br>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=600&amp;size=25&amp;duration=2600&amp;pause=1200&amp;color=24B8D3&amp;center=true&amp;vCenter=true&amp;width=640&amp;height=55&amp;lines=Backend+engineering;Edge+AI+that+runs+offline;Voice+interfaces+that+work+by+phone" width="640" alt="Backend engineering · Offline edge AI · Voice interfaces">
+  <br>
+  <a href="https://ujjwalgarg.in/"><img src="https://img.shields.io/badge/Enter_Mission_Control-087F94?style=for-the-badge" alt="Enter Mission Control"></a>
+  <a href="#mission-log"><img src="https://img.shields.io/badge/Mission_Log-253A52?style=for-the-badge" alt="Jump to Mission Log"></a>
+  <a href="#technical-skills"><img src="https://img.shields.io/badge/Tech_Stack-253A52?style=for-the-badge" alt="Jump to Technical Skills"></a>
 </div>
-
----
 
 ## About me
 
-I build AI-powered web applications, with a focus on systems that work under real constraints. That includes crop-disease detection on phones with no internet connection and healthcare assistants people can reach through an ordinary phone call.
+<img align="right" width="140" src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" alt="Animated coding illustration">
 
-- **Winner** · EnigmaxOpenAI, RIET Jaipur — Janani AI
-- **Finalist** · GFG Hackathon, IIIT Kota — AgriScan
-- **Finalist** · Hacksagon ’26, IIIT Gwalior — Janani 2.0
+I study Computer Science at **IIIT Kota** and build backend and applied AI systems. A couple of problems I like working on are getting crop-disease detection to run on a phone with no connection, and making a healthcare assistant reachable by an ordinary phone call.
+
+**Hackathons** · Winner, EnigmaxOpenAI (Janani AI) · Finalist, GFG Hackathon (AgriScan) · Finalist, Hacksagon ’26 (Janani 2.0)
+
+<br clear="all">
 
 ## Mission Log
 
-Expand a mission to see how it works.
+| Mission | Try it | Source |
+| :--- | :--- | :--- |
+| [![SAT-01 Janani AI](https://img.shields.io/badge/SAT--01-Janani_AI-C64E90?labelColor=202633)](https://ujjwalgarg.in/#janani) | [Live](https://www.jananiai.tech/) | [GitHub](https://github.com/ujjwal6010/hacksagon) |
+| [![SAT-02 AgriScan](https://img.shields.io/badge/SAT--02-AgriScan-238653?labelColor=202633)](https://ujjwalgarg.in/#agriscan) | [Live](https://agriscan.live/) | [GitHub](https://github.com/ujjwal6010/crop) |
+| [![SAT-03 Mantri Drishti](https://img.shields.io/badge/SAT--03-Mantri_Drishti-A36909?labelColor=202633)](https://ujjwalgarg.in/#mantri) | [Live](https://mantri-inky.vercel.app/) | [GitHub](https://github.com/ujjwal6010/mantri_sih) |
+| [![SAT-04 IndraDev](https://img.shields.io/badge/SAT--04-IndraDev-087F94?labelColor=202633)](https://ujjwalgarg.in/#indradev) | [Live](https://deploy-indradev.vercel.app/) | [GitHub](https://github.com/ujjwal6010/indra_dev) |
 
-<details>
-<summary><strong>SAT-01 · Janani AI</strong> — Voice-first healthcare in 22+ Indian languages</summary>
+<details open>
+<summary><strong>SAT-01 · Janani AI</strong> — From voice assistant to telephony</summary>
 
-<br>
-
-A multilingual healthcare assistant with hands-free interaction. The speech pipeline converts voice to text and speaks the reply. ChromaDB retrieves relevant context for the Groq-hosted language model.
-
-**Stack** · ChromaDB, Groq, speech-to-text, text-to-speech
-
-[Live demo](https://ujjuking.xyz/) · [Repository](https://github.com/apoorvslst/riet_maai) · [Portfolio chapter](https://ujjwalgarg.in/#janani)
-
-</details>
-
-<details>
-<summary><strong>SAT-02 · AgriScan</strong> — Offline crop-disease detection on a phone</summary>
-
-<br>
-
-The PWA runs crop-disease classification in the browser using TensorFlow.js and YOLOv8. Farmers can scan a leaf without internet access, and the SMS workflow helps connect them with experts when connectivity is limited.
-
-**Stack** · TensorFlow.js, YOLOv8, PWA, Node.js, SMS
-
-[Live site](https://agriscan.live/) · [Repository](https://github.com/ujjwal6010/crop) · [Portfolio chapter](https://ujjwalgarg.in/#agriscan)
+- **Maa-Sathi** used speech-to-text, text-to-speech, and retrieval with ChromaDB and Groq to support voice interactions in 22+ Indian languages. [Original source](https://github.com/apoorvslst/riet_maai)
+- **Janani 2.0** added phone-call access through Twilio/Exotel and extracted symptoms and severity from call transcripts.
 
 </details>
 
 <details>
-<summary><strong>SAT-03 · Mantri Drishti</strong> — Explainable risk screening for public works</summary>
+<summary><strong>SAT-02 · AgriScan</strong> — What works offline?</summary>
 
-<br>
-
-Screens MPLADS projects by combining rules, anomaly detection, project similarity, and peer benchmarks. Reviewers can trace risk flags to supporting records through an entity graph.
-
-**Stack** · FastAPI, scikit-learn, React, TypeScript
-
-[Live demo](https://mantri-inky.vercel.app/) · [Repository](https://github.com/ujjwal6010/mantri_sih) · [Portfolio chapter](https://ujjwalgarg.in/#mantri)
+- Runs crop-disease inference in the browser with TensorFlow.js and YOLOv8. Farmers can use the PWA without a connection after setup.
+- An SMS integration gives farmers a way to reach experts in low-connectivity areas.
 
 </details>
 
 <details>
-<summary><strong>SAT-04 · IndraDev</strong> — Extreme precipitation across ensemble forecasts</summary>
+<summary><strong>SAT-03 · Mantri Drishti</strong> — What drives a risk score?</summary>
 
-<br>
+- The portfolio demo lets you toggle financial mismatches, statistical anomalies, project overlaps, and delays to see how each factor affects the score.
+- An entity graph shows relationships between projects, contractors, districts, funds, and approvers.
 
-Tracks storm objects across GEFS forecast members using NOAA NOMADS data to show where storm paths and persistence agree.
+</details>
 
-**Stack** · FastAPI, xarray, NetworkX, MapLibre
+<details>
+<summary><strong>SAT-04 · IndraDev</strong> — Where do forecasts agree?</summary>
 
-[Live dashboard](https://deploy-indradev.vercel.app/) · [Repository](https://github.com/ujjwal6010/indra_dev) · [Portfolio chapter](https://ujjwalgarg.in/#indradev)
+- Compares ensemble forecasts for extreme precipitation and visualizes how modeled outcomes vary across members.
 
 </details>
 
 ## Technical Skills
 
+<p>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&amp;logoColor=black" alt="JavaScript">
+  <img src="https://img.shields.io/badge/Python-3776AB?logo=python&amp;logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/Node.js-397939?logo=nodedotjs&amp;logoColor=white" alt="Node.js">
+  <img src="https://img.shields.io/badge/FastAPI-007C70?logo=fastapi&amp;logoColor=white" alt="FastAPI">
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&amp;logoColor=white" alt="PostgreSQL">
+  <img src="https://img.shields.io/badge/TensorFlow.js-A85300?logo=tensorflow&amp;logoColor=white" alt="TensorFlow.js">
+</p>
+
+<details>
+<summary><strong>Expand the full stack from my resume</strong></summary>
+
 | Area | Skills |
-| --- | --- |
-| **Languages** | JavaScript, Python, C/C++, SQL |
-| **Frontend** | React, Next.js, HTML, CSS, Tailwind CSS |
-| **Backend** | Node.js, Express, FastAPI, REST APIs |
-| **Databases** | MongoDB, PostgreSQL, ChromaDB |
-| **AI / LLM** | RAG pipelines, Groq / Llama 3 APIs, TensorFlow.js |
-| **Tools** | Git, GitHub, Postman, Twilio |
-| **Core CS** | Data Structures & Algorithms, OOP, DBMS, Operating Systems, Computer Networks |
+| :--- | :--- |
+| Languages | JavaScript, Python, C/C++, SQL |
+| Frontend | React, Next.js, HTML, CSS, Tailwind CSS |
+| Backend | Node.js, Express, FastAPI, REST APIs |
+| Databases | MongoDB, PostgreSQL, ChromaDB |
+| AI and LLMs | RAG pipelines, Groq and Llama 3 APIs, TensorFlow.js |
+| Tools | Git, GitHub, Postman, Twilio |
+| Core CS | Data Structures & Algorithms, OOP, DBMS, Operating Systems, Computer Networks |
+
+</details>
 
 ## Connect With Me
 
-<div align="center">
-
-<a href="https://ujjwalgarg.in/"><img src="https://img.shields.io/badge/Portfolio-ujjwalgarg.in-18181B?style=for-the-badge" alt="Portfolio at ujjwalgarg.in" /></a>
-<a href="mailto:ujjwalgarghsr28@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email Ujjwal" /></a>
-<a href="https://www.linkedin.com/in/ujjwal-garg-a56245333/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="Ujjwal on LinkedIn" /></a>
-
-</div>
+<p>
+  <a href="https://ujjwalgarg.in/"><img src="https://img.shields.io/badge/Portfolio-087F94?style=for-the-badge" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/ujjwal-garg-a56245333/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="mailto:ujjwalgarghsr28@gmail.com"><img src="https://img.shields.io/badge/Email-B83E31?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email"></a>
+</p>
